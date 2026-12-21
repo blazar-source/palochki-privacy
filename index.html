@@ -17,9 +17,9 @@ footer{padding:24px 8px;text-align:center;font-size:14px}
 </style>
 </head>
 <body><main><article>
-<h1>Политика конфиденциальности</h1>
+<h1 id="ru-heading">Политика конфиденциальности</h1>
 <p>Мобильная игра &#171;Палочки и клеточки&#187; для Android</p>
-<p>Редакция от 19 сентября 2026 года.</p>
+<p>Редакция от 22 декабря 2026 года. RuStore · <a href="#terms">Условия использования</a> · <a href="#en" lang="en">English</a></p>
 <h2>1. Оператор и контакты</h2>
 <p>Разработчик и оператор: индивидуальный предприниматель Бугров Геннадий Дмитрович, ИНН 772162810486, Российская Федерация, студия Blazar Games.</p>
 <p>По вопросам конфиденциальности, обработки и удаления данных: <a href="mailto:blazargames@ya.ru">blazargames@ya.ru</a>.</p>
@@ -36,23 +36,25 @@ footer{padding:24px 8px;text-align:center;font-size:14px}
 <li>запас подсказок и отмен, результаты задачи дня и отметки получения наград;</li>
 <li>настройки звука, музыки, вибрации, анимаций и сложности;</li>
 <li>имена или псевдонимы участников локальной дуэли и результаты их партий;</li>
-<li>выбор пользователя по статистике и технические отметки частоты рекламы.</li>
+<li>возрастная группа, выбор персонализации и статистики, технические отметки частоты рекламы.</li>
 </ul>
 <p>Эти сведения используются для выполнения игровых действий, восстановления партии и сохранения выбранных настроек. Имена участников дуэли и полное содержимое сохранённой партии приложение не отправляет в рекламный или аналитический сервис. Отдельные игровые события и числовые результаты могут передаваться в статистику, как описано ниже.</p>
 <p>Android может сохранять данные игры в системной резервной копии или переносить их на другое устройство в соответствии с настройками пользователя и правилами поставщика операционной системы. Разработчик не управляет такими копиями.</p>
-<h2>4. Выбор статистики</h2>
-<p>Перед первым запуском аналитики и рекламных запросов приложение показывает окно &#171;Данные и реклама&#187;. Кнопка &#171;Разрешить&#187; включает техническую статистику. Кнопка &#171;Без статистики&#187; позволяет продолжить игру без запуска MyTracker. Закрытие этого окна также считается отказом от статистики.</p>
-<p>Выбор &#171;Без статистики&#187; не отключает рекламу: приложение передаёт рекламному SDK Яндекса отрицательное значение настройки согласия. Для загрузки объявления сохраняется сетевое соединение с рекламным сервисом. Такой выбор не означает полного отсутствия передачи технических данных при работе рекламы.</p>
+<h2>4. Возраст, реклама и статистика</h2>
+<p>В версии 0.6.13 при первом запуске окно «Данные и реклама» предлагает включить статистику MyTracker. «Без статистики» и закрытие окна оставляют статистику выключенной. При этом реклама остаётся доступной, и Яндекс получает необходимые для показов технические данные. В этой версии заново выбрать «Без статистики» можно после очистки данных приложения в Android. Это также удалит локальный прогресс.</p>
+<p>В версии 0.6.15 игра спрашивает возрастную группу без даты рождения и документов. До 13 лет и при выборе «Не сейчас» реклама и статистика выключены. С 13 лет игра по умолчанию запрашивает обычную рекламу Яндекса. В 13–17 лет вопроса о персонализации нет.</p>
+<p>С 18 лет можно ответить на вопрос «Персонализировать рекламу?». Только при ответе «Да» игра передаёт Яндексу разрешение на подбор рекламы по интересам. При «Нет» или без положительного ответа рекламные запросы остаются, а игра передаёт Яндексу отрицательное значение согласия. В России это значение само по себе не гарантирует отключения таргетинга на стороне Яндекса. Прежний отказ от обработки данных для рекламы блокирует рекламные запросы.</p>
+<p>Статистика MyTracker доступна с 18 лет и по умолчанию выключена. Её можно включить на том же экране независимо от персонализации. Старый выбор статистики не разрешает персонализацию. Для загрузки рекламы Яндекс получает технические данные устройства и соединения, включая IP-адрес.</p>
 <h2>5. Статистика MyTracker</h2>
 <p>При разрешении статистики приложение использует MyTracker для оценки прохождения уровней, использования помощи, возвращаемости и работы рекламных сценариев. Передаются названия событий и их параметры: запуск игры, этап обучения, режим и номер уровня, результат, счёт, звёзды, длительность, факты хода, закрытия клетки, подсказки, отмены и рекламного показа. Это помогает находить ошибки и улучшать сложность и удобство игры.</p>
-<p>В настройках MyTracker включён детский режим, исключающий сбор идентификаторов устройства и местоположения согласно документации сервиса; автоматический сбор покупок отключён. Имена игроков и произвольный пользовательский текст в события не включаются. При сетевом обращении сервису доступны технические сведения соединения, в том числе IP-адрес.</p>
+<p>В MyTracker включён детский режим. Он ограничивает сбор рекламного идентификатора Google, App Set ID и геоданных устройства. Сервис может использовать технический идентификатор экземпляра приложения. Автоматический сбор покупок отключён. Имена игроков и произвольный пользовательский текст в события не включаются. При сетевом обращении сервису доступны технические сведения соединения, в том числе IP-адрес.</p>
 <p>Подробнее о настройках сервиса: <a href="https://docs.tracker.my.com/ru/sdk/android/api">документация MyTracker</a>.</p>
 <h2>6. Реклама Яндекса</h2>
 <p>Yandex Mobile Ads используется для добровольного просмотра рекламы за одну подсказку и полноэкранной рекламы между партиями. На игровом поле нет баннера. Отсутствие готового объявления не препятствует переходу к следующему уровню.</p>
 <p>Рекламный сервис получает технические сведения, необходимые для сетевого запроса и показа объявления. В зависимости от настроек SDK и Android могут обрабатываться идентификаторы устройства, сведения об устройстве и приложении, IP-адрес и взаимодействия с рекламой. Приложение передаёт выбор согласия до инициализации SDK, отключает отслеживание местоположения и включает настройку возрастного ограничения. Наличие SDK не означает, что все данные, доступные в его стандартной конфигурации, собираются при этих настройках.</p>
 <p>Условия обработки рекламным сервисом: <a href="https://yandex.ru/legal/confidential/ru/">политика конфиденциальности Яндекса</a>. Сведения о категориях данных SDK: <a href="https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android">документация Yandex Mobile Ads</a>.</p>
 <h2>7. Разрешения и внешние сервисы</h2>
-<p>Игра использует доступ к интернету и состоянию сети для рекламы и разрешённой статистики, а вибрацию — для игрового отклика. В составе приложения могут присутствовать служебные разрешения SDK, включая доступ к рекламному идентификатору и источнику установки. Их фактическое использование ограничивается настройками интеграции и Android.</p>
+<p>Игра использует доступ к интернету и состоянию сети для рекламы и разрешённой статистики, а вибрацию — для игрового отклика. В версии 0.6.15 для RuStore есть разрешение на доступ к рекламному идентификатору Google (AD_ID). В составе приложения также могут присутствовать служебные разрешения SDK для определения источника установки. Их фактическое использование ограничивается настройками интеграции и Android.</p>
 <p>Игра не запрашивает доступ к камере, микрофону, контактам, SMS, фотографиям и геолокации. Отдельный веб-счётчик Яндекс Метрики в игру не встроен. Если пользователь открывает сайт разработчика или рекламодателя, обработка данных на этом сайте регулируется его собственными условиями; данная политика описывает мобильную игру.</p>
 <p>Технические данные передаются непосредственно соответствующим рекламным и аналитическим сервисам. Разработчик не продаёт пользовательские данные. Локальные имена игроков и сохранения не используются для рекламного профилирования разработчиком.</p>
 <h2>8. Цели и основания обработки</h2>
@@ -60,13 +62,57 @@ footer{padding:24px 8px;text-align:center;font-size:14px}
 <p>Сетевая обработка при показе рекламы осуществляется в целях предоставления и учёта объявлений с применением выбранных ограничений и условий рекламного сервиса. Публикация этой политики сама по себе не считается согласием пользователя на обработку данных, для которой требуется отдельное согласие.</p>
 <h2>9. Обращения в поддержку</h2>
 <p>Если пользователь пишет на электронную почту поддержки, оператор получает адрес отправителя, текст письма и приложенные пользователем материалы. Они используются для ответа, решения проблемы и рассмотрения запросов о данных. Не направляйте пароли, платёжные реквизиты или другие сведения, которые не нужны для решения вопроса.</p>
-<h2>10. Хранение и удаление</h2>
+<h2 id="delete">10. Хранение и удаление</h2>
 <p>Локальные данные сохраняются до их удаления пользователем. &#171;Сбросить прогресс&#187; внутри игры сбрасывает игровые данные; это не равнозначно удалению всех служебных файлов SDK. Для удаления всех локальных данных используйте очистку хранилища приложения в настройках Android. Резервные копии управляются отдельно средствами системы.</p>
 <p>Данные внешних сервисов хранятся и удаляются по условиям этих сервисов и применимому законодательству. Очистка приложения не удаляет автоматически ранее переданные сведения на их серверах. Сведения из обращений хранятся в течение рассмотрения обращения и срока, необходимого для выполнения установленных законом обязанностей или защиты прав, после чего подлежат удалению либо обезличиванию.</p>
 <p>Для отзыва согласия, запроса сведений, исправления или удаления данных напишите на <a href="mailto:blazargames@ya.ru">blazargames@ya.ru</a>, указав название игры и суть обращения. Оператор может запросить только сведения, необходимые для подтверждения прав заявителя и поиска данных. Отзыв согласия не отменяет законность обработки, выполненной до его получения.</p>
-<p>В текущей версии нет отдельной кнопки отзыва в игре. Чтобы при следующем запуске заново выбрать &#171;Без статистики&#187;, можно очистить данные приложения средствами Android; это также удалит локальный прогресс. Для обращения об уже переданных данных используйте почту поддержки.</p>
+<p>В версии 0.6.15 изменить возрастную группу, персонализацию или статистику можно в игре через «Настройки» → «Данные и реклама» → «Изменить выбор». При отключении активного сервиса игра перезапускается с сохранением прогресса. Для обращения об уже переданных данных используйте почту поддержки.</p>
 <h2>11. Дети</h2>
 <p>Игра не содержит чата или публичных профилей. Для локальной дуэли достаточно вымышленных имён. Родитель или законный представитель может обратиться по вопросам обработки данных ребёнка на указанную почту. Используемые ограничения рекламного и аналитического SDK описаны выше; они не заменяют согласие законного представителя там, где оно требуется.</p>
 <h2>12. Изменения политики</h2>
 <p>При изменении функций, состава сервисов или порядка обработки данных политика обновляется. Актуальная редакция размещается по ссылке на странице игры; дата редакции указывается в начале документа. Если для новых целей требуется согласие, одна лишь публикация обновлённого текста его не заменяет.</p>
+    <section lang="en" aria-labelledby="en">
+      <h2 id="en">Sticks and Squares: privacy policy for RuStore</h2>
+      <p>Package: <code>ru.blazar.palochki</code>. Developer: Gennady Dmitrovich Bugrov, individual entrepreneur (Blazar Games). For privacy or deletion requests, email <a href="mailto:blazargames@ya.ru">blazargames@ya.ru</a>.</p>
+      <p>Updated 22 December 2026 · <a href="#terms-en">Terms of Use</a> · <a href="#ru-heading" lang="ru">Русский</a></p>
+      <h3>What the game stores</h3>
+      <p>You do not need an account, phone number, or email to play. Unfinished games, moves, results, settings, and names chosen for matches on one device are saved on your device. Players may use nicknames. There are no in-app purchases. The game can be played offline.</p>
+      <p>If Android backup or device transfer is enabled, Android may back up or transfer game data. You can manage those copies from your device or linked account settings. The developer cannot access your Android backups.</p>
+      <h3>Ads and analytics</h3>
+      <p>In version 0.6.15, choose an age group without entering a date of birth or providing documents. Ads and analytics stay off for players under 13 or if you choose Not now. From age 13 the game requests ordinary ads by default. Yandex receives technical data, including your IP address, to serve and measure ads. Players aged 13–17 do not see a personalization question.</p>
+      <p>Only players aged 18 and over see “Personalize ads?”. Only Yes tells Yandex that you allow interest-based ads. With No or without consent to personalization, the game keeps requesting ads and sends a negative consent value to Yandex. In Russia, this SDK setting alone does not guarantee that Yandex disables targeting. A saved refusal of processing for ads blocks ad requests. Previous permission to process data does not grant permission to personalize ads.</p>
+      <p>MyTracker analytics is optional for players aged 18 and over and is off by default. The game stores your age group and choices on this device. An earlier analytics choice does not authorize ad personalization.</p>
+      <p>In version 0.6.13, the Data and ads screen controls MyTracker analytics. Choosing No analytics or closing that screen keeps analytics off. Ads can still be shown and technical data is still sent to Yandex. To repeat the choice in that version, clearing app storage in Android also erases local progress.</p>
+      <ul>
+        <li><strong>Yandex ads.</strong> Yandex LLC receives technical information about the device and connection, including its IP address, and information about ad impressions and interactions. This is used to load, show, and measure ads: optional videos for a hint and ads between games. Yandex may use this data to personalize ads. See the <a href="https://yandex.com/legal/confidential/">Yandex privacy policy</a>.</li>
+        <li><strong>MyTracker analytics (VK LLC).</strong> The service receives the app version, device model and system, connection information (including the IP address), a technical identifier for the app instance, diagnostics, and gameplay events. Examples include opening the game, game mode, level number, match outcome, and hint use. If both services are enabled, analytics can also receive ad impression and reward events. We use the reports to improve levels. MyTracker also uses technical information for fraud prevention. See the <a href="https://help.mail.ru/legal/terms/mytracker/eng/privacy">MyTracker policy for the EEA, UK, and Switzerland</a> or its <a href="https://tracker.my.com/ru/legal/privacy-policy">policy for other regions</a>.</li>
+      </ul>
+      <p>The game does not request device location. RuStore version 0.6.15 includes permission to access the Google advertising ID (AD_ID). Actual access depends on Android and SDK settings. MyTracker uses KidMode, which limits collection of the Google advertising ID, App Set ID and device location. Providers may infer an approximate region from the IP address. Player names and saved game files are not sent to either the advertising or analytics provider.</p>
+      <p>The providers process information under the policies linked above. They may involve partners and affiliates and retain information as needed for those purposes or to comply with the law. There is no single retention period for all such information. MyTracker states that data may be processed in Russia.</p>
+      <p>To change your age group in version 0.6.15, open Settings → Data and ads → Change choices. You can also change your personalization and analytics choices there. Not now is available on the initial screen. In Settings, Cancel keeps your existing choices. If you turn off a previously enabled service, the game restarts without losing your progress. Opting out does not delete data previously sent. To request access or deletion, email us at the address above. We will review the request and, where needed, pass it on to the relevant provider.</p>
+      <h3>Permissions and children</h3>
+      <p>The game uses internet access and network status for ads and optional analytics, and vibration for feedback. It does not request camera, microphone, contacts, SMS or photo access. It has no chat or public profiles. Parents or guardians can contact us about their child’s data. Where parental consent is required, SDK settings do not replace it.</p>
+      <h3 id="delete-en">Retention, deletion, and support</h3>
+      <p>To request deletion, email <a href="mailto:blazargames@ya.ru">blazargames@ya.ru</a>. Mention Sticks and Squares, RuStore, the data to delete (ads, analytics or support correspondence) and the approximate dates. Please do not send passwords or identity documents. If we cannot locate a record with this information, we will explain what else we need. Some information may be retained if required by law.</p>
+      <p>Reset progress deletes local game data but leaves your Data and Ads choices in place. To delete all local app data, clear the app's storage in Android settings. Manage and delete system backups separately if needed.</p>
+      <p>If you contact support, we use your email address and message to answer and resolve your request. We keep the correspondence for as long as needed for that purpose or as required by law. For access to or deletion of support correspondence, email the address above.</p>
+    </section>
+    <section lang="ru" aria-labelledby="terms">
+      <h2 id="terms">Условия использования</h2>
+      <p>В версии 0.6.13 отказ от статистики не отключает рекламу. Далее приведены условия для версии 0.6.15.</p>
+      <p>«Палочки и клеточки» — бесплатная игра Blazar Games. Аккаунт не нужен. Основные режимы работают без интернета. Партии и прогресс хранятся на устройстве. После очистки данных или удаления игры прогресс может не восстановиться.</p>
+      <p>С 13 лет между партиями могут появляться объявления. С 18 лет можно отдельно выбрать персонализацию. За добровольный просмотр видео до конца можно получить одну подсказку. Доступность видео зависит от подключения и рекламного сервиса.</p>
+      <p>В игре нет покупок за реальные деньги. Награды нельзя обменять на деньги. Видео за подсказку и статистика необязательны. Эти условия не дают согласия на обработку данных для рекламы или статистики. Подробнее о выборе и его отмене — в политике конфиденциальности.</p>
+      <p>Эти условия не ограничивают ваши права по закону. По вопросам игры обращайтесь на <a href="mailto:blazargames@ya.ru">blazargames@ya.ru</a>.</p>
+      <p><a href="#ru-heading">Политика конфиденциальности</a></p>
+    </section>
+    <section lang="en" aria-labelledby="terms-en">
+      <h2 id="terms-en">Terms of Use</h2>
+      <p>In version 0.6.13, declining analytics does not disable ads. The following terms apply to version 0.6.15.</p>
+      <p>Sticks and Squares is a free game by Blazar Games. No account is needed. The main modes work offline. Games and progress are stored on your device. Clearing app data or uninstalling the game may permanently erase your progress.</p>
+      <p>Players aged 13 and over may see ads between games. Players aged 18 and over can choose personalization. You can earn one hint by choosing to watch a video to the end. Video availability depends on your connection and the ad service.</p>
+      <p>There are no real-money purchases. Rewards cannot be exchanged for money. Rewarded videos and analytics are optional. These terms do not grant consent to data processing for ads or analytics. The privacy policy explains how to change or withdraw your choices.</p>
+      <p>These terms do not limit your rights under applicable law. For help with the game, contact <a href="mailto:blazargames@ya.ru">blazargames@ya.ru</a>.</p>
+      <p><a href="#en">Privacy policy</a></p>
+    </section>
 </article><footer><a href="https://blazarauthor.ru/">Blazar Games · Вселенная Блазара</a></footer></main></body></html>
